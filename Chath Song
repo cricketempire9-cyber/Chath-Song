@@ -1,0 +1,7 @@
+chhath: [
+  {title:"Chhath Geet 1", artist:"Chhath Special", file:"music/chhath_song_1.mp3"},
+  {title:"Chhath Geet 2", artist:"Chhath Special", file:"music/chhath_song_2.mp3"},
+  {title:"Chhath Geet 3", artist:"Chhath Special", file:"music/chhath_song_3.mp3"},
+  {title:"Chhath Geet 4", artist:"Chhath Special", file:"music/chhath_song_4.mp3"},
+  {title:"Chhath Geet 5", artist:"Chhath Special", file:"music/chhath_song_5.mp3"}
+]
